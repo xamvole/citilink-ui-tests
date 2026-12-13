@@ -1,6 +1,7 @@
-<p align="center"><strong><img src="src/test/resources/images/icons/citilink.png" alt="" height="32"> UI-автотесты Ситилинка</strong></p>
+<p align="center"><strong><img src="src/test/resources/images/icons/citilink.png" alt="" height="32"> Проект по автоматизации тестирования для  интернет-магазина [Ситилинк](https://www.citilink.ru/).</strong></p>
 
-Проект автоматизации UI-тестирования интернет-магазина [Ситилинк](https://www.citilink.ru/). Проверяются навигация, поиск товаров и работа с корзиной.
+
+«Ситили́нк» — российская сеть магазинов, осуществляющая продажу компьютерной, цифровой и бытовой техники и позиционирующая себя как электронный дискаунтер. Основные цели включают проверку функциональности сайта, генерацию подробных отчетов и интеграцию с CI/CD.
 
 <p align="center">
   <a href="https://www.jetbrains.com/idea/"><img src="src/test/resources/images/icons/idea.svg" height="44" width="44" alt="IntelliJ IDEA" title="IntelliJ IDEA"></a>
