@@ -1,4 +1,4 @@
-<p align="center"><strong><img src="src/test/resources/images/icons/citilink.png" alt="" height="32"> Проект по автоматизации тестирования для  интернет-магазина [Ситилинк](https://www.citilink.ru/).</strong></p>
+<p align="center"><strong><img src="src/test/resources/images/icons/citilink.png" alt="" height="32"> Проект по автоматизации тестирования для  интернет-магазина Ситилинк(https://www.citilink.ru/).</strong></p>
 
 
 «Ситили́нк» — российская сеть магазинов, осуществляющая продажу компьютерной, цифровой и бытовой техники и позиционирующая себя как электронный дискаунтер. Основные цели включают проверку функциональности сайта, генерацию подробных отчетов и интеграцию с CI/CD.
