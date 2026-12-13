@@ -47,8 +47,7 @@
 .\gradlew.bat clean test -Ptag=smoke
 ```
 
-В IntelliJ IDEA доступны отдельные задачи Gradle: `smokeTest`, `regressionTest`, `cartTest`, `searchTest`, `navigationTest`. Параметры `browser`, `browserVersion` и `browserSize` позволяют задавать настройки браузера без изменения кода.
-
+В IntelliJ IDEA доступны отдельные задачи Gradle: `smokeTest`, `regressionTest`, `cartTest`, `searchTest`, `navigationTest`. 
 <a name="jenkins"></a>
 
 **Запуск в Jenkins**
